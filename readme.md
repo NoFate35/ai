@@ -11,3 +11,7 @@ https://learn.chatgpt.com/docs/image-inputs
 https://learn.chatgpt.com/docs/image-inputs
 
 https://learn.chatgpt.com/docs/image-generation
+
+https://openai.com/academy/chatgpt-sites/
+
+https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites

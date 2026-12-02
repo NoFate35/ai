@@ -12,6 +12,16 @@ https://learn.chatgpt.com/docs/image-inputs
 
 https://learn.chatgpt.com/docs/image-generation
 
-https://openai.com/academy/chatgpt-sites/
+https://learn.chatgpt.com/docs/artifacts-viewer
 
-https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites
+https://learn.chatgpt.com/docs/artifacts-viewer
+
+https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+
+https://support.google.com/docs/answer/56470?hl=ru
+
+https://learn.chatgpt.com/docs/artifacts-viewer
+
+https://www.rfc-editor.org/rfc/rfc4180
+
+https://www.rfc-editor.org/rfc/rfc8259

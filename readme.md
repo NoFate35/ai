@@ -25,3 +25,7 @@ https://learn.chatgpt.com/docs/artifacts-viewer
 https://www.rfc-editor.org/rfc/rfc4180
 
 https://www.rfc-editor.org/rfc/rfc8259
+
+https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.manualworkflowtrigger/
+
+https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.set/
